@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.cinderssc_gypsy.topbins",
+      "sha256_cert_fingerprints": [
+        "16:82:D3:ED:2F:F4:29:64:D6:74:84:88:11:93:31:21:84:47:0A:E8:72:07:35:FC:3E:DF:FE:5A:E5:BB:83:3D"
+      ]
+    }
+  }
+]
